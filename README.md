@@ -228,15 +228,15 @@ Status:
 ## 📜 Recent Activity
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: 2026-12-02 18:52:33
+Last updated: 2026-12-03 21:24:48
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
+1. ⬆️ Pushed changes to [DaLongZhuaZi/dlz-clash-rules](https://github.com/DaLongZhuaZi/dlz-clash-rules)<br>
 2. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
-3. ⬆️ Pushed changes to [DaLongZhuaZi/dlz-clash-rules](https://github.com/DaLongZhuaZi/dlz-clash-rules)<br>
+3. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
 4. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
-5. ⬆️ Pushed changes to [DaLongZhuaZi/dlz-clash-rules](https://github.com/DaLongZhuaZi/dlz-clash-rules)<br>
+5. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
