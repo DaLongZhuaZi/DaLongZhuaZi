@@ -228,12 +228,12 @@ Status:
 ## 📜 Recent Activity
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: 2026-12-07 07:22:08
+Last updated: 2026-12-07 16:10:57
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. Forked [DaLongZhuaZi/BilibiliSponsorBlock](https://github.com/DaLongZhuaZi/BilibiliSponsorBlock) from [yingluom/BilibiliSponsorBlock](https://github.com/yingluom/BilibiliSponsorBlock)<br>
-2. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
+1. ⬆️ Pushed changes to [DaLongZhuaZi/dlz-clash-rules](https://github.com/DaLongZhuaZi/dlz-clash-rules)<br>
+2. Forked [DaLongZhuaZi/BilibiliSponsorBlock](https://github.com/DaLongZhuaZi/BilibiliSponsorBlock) from [yingluom/BilibiliSponsorBlock](https://github.com/yingluom/BilibiliSponsorBlock)<br>
 3. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
 4. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
 5. ⬆️ Pushed changes to [DaLongZhuaZi/carriagereturn](https://github.com/DaLongZhuaZi/carriagereturn)<br>
