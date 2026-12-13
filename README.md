@@ -228,12 +228,12 @@ Status:
 ## 📜 Recent Activity
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: 2026-12-13 10:54:28
+Last updated: 2026-12-14 01:42:19
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. Released [Muse 小屋 v0.1.1](https://github.com/DaLongZhuaZi/muse-xiaowu/releases/tag/v0.1.1) in [DaLongZhuaZi/muse-xiaowu](https://github.com/DaLongZhuaZi/muse-xiaowu)<br>
-2. Released [Muse 小屋 v0.1.0](https://github.com/DaLongZhuaZi/muse-xiaowu/releases/tag/v0.1.0) in [DaLongZhuaZi/muse-xiaowu](https://github.com/DaLongZhuaZi/muse-xiaowu)<br>
+1. ⬆️ Pushed changes to [DaLongZhuaZi/muse-xiaowu](https://github.com/DaLongZhuaZi/muse-xiaowu)<br>
+2. ⬆️ Pushed changes to [DaLongZhuaZi/yszhp-app](https://github.com/DaLongZhuaZi/yszhp-app)<br>
 3. ⬆️ Pushed changes to [DaLongZhuaZi/yszhp-app](https://github.com/DaLongZhuaZi/yszhp-app)<br>
 4. ⬆️ Pushed changes to [DaLongZhuaZi/yszhp-app](https://github.com/DaLongZhuaZi/yszhp-app)<br>
 5. ⬆️ Pushed changes to [DaLongZhuaZi/yszhp-app](https://github.com/DaLongZhuaZi/yszhp-app)<br>
